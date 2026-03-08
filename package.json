@@ -1,0 +1,26 @@
+{
+  "name": "apiviz",
+  "private": true,
+  "packageManager": "pnpm@10.31.0",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "type-check": "turbo type-check",
+    "clean": "turbo clean",
+    "dev:web": "turbo dev --filter=@apiviz/web",
+    "dev:server": "turbo dev --filter=@apiviz/server",
+    "db:generate": "turbo db:generate --filter=@apiviz/server",
+    "db:migrate": "turbo db:migrate --filter=@apiviz/server",
+    "db:seed": "turbo db:seed --filter=@apiviz/server"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild", "lefthook"]
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.6",
+    "lefthook": "^2.1.3",
+    "turbo": "^2.8.14",
+    "typescript": "^5.9.3"
+  }
+}

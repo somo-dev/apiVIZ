@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+:root {
+  /* Backgrounds */
+  --bg-base: #0a0e14;
+  --bg-surface: #111820;
+  --bg-elevated: #1a2233;
+  --bg-overlay: rgba(0, 0, 0, 0.7);
+
+  /* Borders */
+  --border-subtle: #1e2a3a;
+  --border-muted: #2a3a4e;
+  --border-accent: #3a4f6e;
+
+  /* Text */
+  --text-primary: #e4e8f0;
+  --text-secondary: #8a95a8;
+  --text-muted: #4a5568;
+
+  /* Status Colors — Pipeline */
+  --status-passed: #4ade80;
+  --status-passed-glow: rgba(74, 222, 128, 0.3);
+  --status-failed: #f43f5e;
+  --status-failed-glow: rgba(244, 63, 94, 0.3);
+  --status-checking: #f59e0b;
+  --status-checking-glow: rgba(245, 158, 11, 0.3);
+  --status-idle: #4a5568;
+
+  /* HTTP Method Colors */
+  --method-get: #22d3ee;
+  --method-post: #a78bfa;
+  --method-put: #fbbf24;
+  --method-patch: #fb923c;
+  --method-delete: #f43f5e;
+  --method-options: #8a95a8;
+  --method-head: #8a95a8;
+
+  /* Status Code Badge Colors */
+  --code-2xx: #4ade80;
+  --code-3xx: #22d3ee;
+  --code-4xx: #f59e0b;
+  --code-5xx: #f43f5e;
+
+  /* Accent */
+  --accent-primary: #6366f1;
+  --accent-hover: #818cf8;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* Border radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-glow-green: 0 0 20px var(--status-passed-glow);
+  --shadow-glow-red: 0 0 20px var(--status-failed-glow);
+  --shadow-glow-amber: 0 0 20px var(--status-checking-glow);
+
+  /* Fonts */
+  --font-display: "JetBrains Mono", "Fira Code", monospace;
+  --font-body: "IBM Plex Sans", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-base);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-muted);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-accent);
+}
